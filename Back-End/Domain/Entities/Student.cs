@@ -11,6 +11,8 @@ namespace Domain.Entities
         public string Institution { get; private set; }
         public DateTime CourseEndDate { get; private set; }
 
+        public Card Card { get; private set; }
+
         public Student() { }
 
         public Student(int userId, string number, string agency, string password, TypeAccount typeAccount, string studentId, string institution, DateTime courseEndDate)
@@ -18,7 +20,7 @@ namespace Domain.Entities
             UserId = userId;
             Number = number;
             Agency = agency;
-            Balance = 00.00;
+            Balance = 0;
             Password = password;
             CreatedAt = DateTime.Now;
             TypeAccount = typeAccount;

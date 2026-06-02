@@ -27,12 +27,22 @@ namespace Domain.Entities
             IsActive = true;
         }
 
-        public void Atualizar(string name, string cpf, string phone, string email)
+        public void Update(string name, string cpf, string phone, string email)
         {
             Name = name;
             Cpf = cpf;
             Phone = phone;
             Email = email;
+        }
+
+        public void Desactivate()
+        {
+            IsActive = false;
+        }
+
+        public void Activate()
+        {
+            IsActive = true;
         }
     }
 }

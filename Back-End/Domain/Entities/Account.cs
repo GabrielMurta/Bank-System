@@ -22,5 +22,20 @@ namespace Domain.Entities
         
         public Account () { }
 
+        public void Block()
+        {
+            TypeSituation = TypeSituation.Blocked;
+        }
+
+        public void Activate()
+        {
+            TypeSituation = TypeSituation.Active;
+        }
+
+        public void Disable()
+        {
+            TypeSituation = TypeSituation.Disable;
+        }
+
     }
 }

@@ -7,7 +7,11 @@ namespace Domain.Entities
 {
     public class Cheking : Account
     {
-        public List<Card> Cards { get; private set; }
+        public bool ActivateCredit { get; private set; }
+        public double CreditLimit { get; private set; }
+        public double CreditSpend { get; private set; }
+
+        public Card Card { get; private set; }
 
         public Cheking() { }
 
@@ -16,13 +20,15 @@ namespace Domain.Entities
             UserId = userId;
             Number = number;
             Agency = agency;
-            Balance = 00.00;
+            Balance = 0;
             Password = password;
             CreatedAt = DateTime.Now;
             TypeAccount = typeAccount;
             TypeSituation = TypeSituation.Active;
             Transactions = new List<Transaction>();
-            Cards = new List<Card>();
+            ActivateCredit = false;
+            CreditLimit = 0;
+            CreditSpend = 0;
         }
     }
 }

@@ -1,4 +1,4 @@
-﻿using Domain.Enums;
+﻿    using Domain.Enums;
 using System;
 using System.Collections.Generic;
 using System.Text;
@@ -7,8 +7,10 @@ namespace Domain.Entities
 {
     public class Joint : Account
     {
-        public List<User> Holders { get; private set; }
         public bool RequiredAllSignatures { get; private set; }
+
+        public List<User> Holders { get; private set; }
+        public List<Card> Cards { get; private set; }
 
         public Joint() { }
 
@@ -17,7 +19,7 @@ namespace Domain.Entities
             UserId = userId;
             Number = number;
             Agency = agency;
-            Balance = 00.00;
+            Balance = 0;
             Password = password;
             TypeAccount = typeAccount;
             TypeSituation = TypeSituation.Active;

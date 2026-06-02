@@ -18,5 +18,7 @@ namespace Domain.Entities
 
         public int AccountId { get; private set; }
         public Account Account { get; private set; }
+
+        
     }
 }

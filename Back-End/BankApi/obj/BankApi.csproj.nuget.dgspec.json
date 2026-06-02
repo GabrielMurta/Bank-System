@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\user\\Desktop\\Projetos\\Expensive Tracker\\ExpensiveApi\\BankApi.csproj": {}
+    "C:\\Users\\user\\Desktop\\Projetos\\Bank System\\Back-End\\BankApi\\BankApi.csproj": {}
   },
   "projects": {
-    "C:\\Users\\user\\Desktop\\Projetos\\Expensive Tracker\\ExpensiveApi\\BankApi.csproj": {
+    "C:\\Users\\user\\Desktop\\Projetos\\Bank System\\Back-End\\BankApi\\BankApi.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\user\\Desktop\\Projetos\\Expensive Tracker\\ExpensiveApi\\BankApi.csproj",
+        "projectUniqueName": "C:\\Users\\user\\Desktop\\Projetos\\Bank System\\Back-End\\BankApi\\BankApi.csproj",
         "projectName": "BankApi",
-        "projectPath": "C:\\Users\\user\\Desktop\\Projetos\\Expensive Tracker\\ExpensiveApi\\BankApi.csproj",
+        "projectPath": "C:\\Users\\user\\Desktop\\Projetos\\Bank System\\Back-End\\BankApi\\BankApi.csproj",
         "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\user\\Desktop\\Projetos\\Expensive Tracker\\ExpensiveApi\\obj\\",
+        "outputPath": "C:\\Users\\user\\Desktop\\Projetos\\Bank System\\Back-End\\BankApi\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

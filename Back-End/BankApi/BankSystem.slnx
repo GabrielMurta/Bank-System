@@ -1,4 +1,6 @@
 <Solution>
-  <Project Path="../Domain/Domain.csproj" />
-  <Project Path="BankApi.csproj" />
+  <Project Path="../BankSystem.Application/BankSystem.Application.csproj" Id="77c7d2d7-e177-457a-aaf6-f969aa3bafb9" />
+  <Project Path="../BankSystem.Infrastructure/BankSystem.Infrastructure.csproj" Id="522ee623-dad2-412c-84b2-6eb19a971a26" />
+  <Project Path="../Domain/BankSystem.Domain.csproj" />
+  <Project Path="BankSystem.Api.csproj" />
 </Solution>

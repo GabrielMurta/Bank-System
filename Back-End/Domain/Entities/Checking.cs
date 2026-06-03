@@ -5,7 +5,7 @@ using System.Text;
 
 namespace Domain.Entities
 {
-    public class Cheking : Account
+    public class Checking : Account
     {
         public bool ActivateCredit { get; private set; }
         public double CreditLimit { get; private set; }
@@ -13,9 +13,9 @@ namespace Domain.Entities
 
         public Card Card { get; private set; }
 
-        public Cheking() { }
+        public Checking() { }
 
-        public Cheking(int userId, string number, string agency, string password, TypeAccount typeAccount)
+        public Checking(int userId, string number, string agency, string password, TypeAccount typeAccount)
         {
             UserId = userId;
             Number = number;

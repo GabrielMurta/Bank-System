@@ -19,7 +19,7 @@ namespace BankSystem.Infrastructure.Data
         public DbSet<Saving> SavingAccounts { get; set; }
         public DbSet<Joint> JointAccounts { get; set; }
         public DbSet<Student> StudentAccounts { get; set; }
-        public DbSet<Transaction> Transactions { get; set; }
+        public DbSet<Transaction> Transactions { get; set; }    
         public DbSet<Card> Cards { get; set; }
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)

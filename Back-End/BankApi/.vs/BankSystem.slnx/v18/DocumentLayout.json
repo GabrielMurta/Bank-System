@@ -3,34 +3,25 @@
   "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\Projetos\\Bank System\\Back-End\\BankApi\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{B5C8CBAE-DE02-7B4C-706D-5B7BB03EEA4F}|..\\Domain\\BankSystem.Domain.csproj|c:\\users\\user\\desktop\\projetos\\bank system\\back-end\\domain\\enums\\typeaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B5C8CBAE-DE02-7B4C-706D-5B7BB03EEA4F}|..\\Domain\\Domain.csproj|c:\\users\\user\\desktop\\projetos\\bank system\\back-end\\domain\\entities\\joint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B5C8CBAE-DE02-7B4C-706D-5B7BB03EEA4F}|..\\Domain\\Domain.csproj|c:\\users\\user\\desktop\\projetos\\bank system\\back-end\\domain\\entities\\cheking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{522EE623-DAD2-412C-84B2-6EB19A971A26}|..\\BankSystem.Infrastructure\\BankSystem.Infrastructure.csproj|c:\\users\\user\\desktop\\projetos\\bank system\\back-end\\banksystem.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{77C7D2D7-E177-457A-AAF6-F969AA3BAFB9}|..\\BankSystem.Application\\BankSystem.Application.csproj|c:\\users\\user\\desktop\\projetos\\bank system\\back-end\\banksystem.application\\interfaces\\repository\\iaccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C43502E5-DA4B-64B4-B8EF-EE912C0C5502}|..\\Domain\\BankSystem.Domain.csproj|c:\\users\\user\\desktop\\projetos\\bank system\\back-end\\domain\\entities\\joint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B5C8CBAE-DE02-7B4C-706D-5B7BB03EEA4F}|..\\Domain\\Domain.csproj|c:\\users\\user\\desktop\\projetos\\bank system\\back-end\\domain\\entities\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C43502E5-DA4B-64B4-B8EF-EE912C0C5502}|..\\Domain\\BankSystem.Domain.csproj|c:\\users\\user\\desktop\\projetos\\bank system\\back-end\\domain\\entities\\cheking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B5C8CBAE-DE02-7B4C-706D-5B7BB03EEA4F}|..\\Domain\\Domain.csproj|c:\\users\\user\\desktop\\projetos\\bank system\\back-end\\domain\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C43502E5-DA4B-64B4-B8EF-EE912C0C5502}|..\\Domain\\BankSystem.Domain.csproj|c:\\users\\user\\desktop\\projetos\\bank system\\back-end\\domain\\entities\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B5C8CBAE-DE02-7B4C-706D-5B7BB03EEA4F}|..\\Domain\\Domain.csproj|c:\\users\\user\\desktop\\projetos\\bank system\\back-end\\domain\\entities\\saving.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C43502E5-DA4B-64B4-B8EF-EE912C0C5502}|..\\Domain\\BankSystem.Domain.csproj|c:\\users\\user\\desktop\\projetos\\bank system\\back-end\\domain\\entities\\saving.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B5C8CBAE-DE02-7B4C-706D-5B7BB03EEA4F}|..\\Domain\\Domain.csproj|c:\\users\\user\\desktop\\projetos\\bank system\\back-end\\domain\\entities\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C43502E5-DA4B-64B4-B8EF-EE912C0C5502}|..\\Domain\\BankSystem.Domain.csproj|c:\\users\\user\\desktop\\projetos\\bank system\\back-end\\domain\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B5C8CBAE-DE02-7B4C-706D-5B7BB03EEA4F}|..\\Domain\\Domain.csproj|c:\\users\\user\\desktop\\projetos\\bank system\\back-end\\domain\\enums\\typesituation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C43502E5-DA4B-64B4-B8EF-EE912C0C5502}|..\\Domain\\BankSystem.Domain.csproj|c:\\users\\user\\desktop\\projetos\\bank system\\back-end\\domain\\enums\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -40,7 +31,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 251,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 9,
           "Children": [
             {
               "$type": "Bookmark",
@@ -56,80 +47,28 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "TypeAccount.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Projetos\\Bank System\\Back-End\\Domain\\Enums\\TypeAccount.cs",
-              "RelativeDocumentMoniker": "..\\Domain\\Enums\\TypeAccount.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Projetos\\Bank System\\Back-End\\Domain\\Enums\\TypeAccount.cs",
-              "RelativeToolTip": "..\\Domain\\Enums\\TypeAccount.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T01:57:01.558Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "IAccountRepository.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Projetos\\Bank System\\Back-End\\BankSystem.Application\\Interfaces\\Repository\\IAccountRepository.cs",
-              "RelativeDocumentMoniker": "..\\BankSystem.Application\\Interfaces\\Repository\\IAccountRepository.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Projetos\\Bank System\\Back-End\\BankSystem.Application\\Interfaces\\Repository\\IAccountRepository.cs",
-              "RelativeToolTip": "..\\BankSystem.Application\\Interfaces\\Repository\\IAccountRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T01:34:58.779Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "AppDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Projetos\\Bank System\\Back-End\\BankSystem.Infrastructure\\Data\\AppDbContext.cs",
-              "RelativeDocumentMoniker": "..\\BankSystem.Infrastructure\\Data\\AppDbContext.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Projetos\\Bank System\\Back-End\\BankSystem.Infrastructure\\Data\\AppDbContext.cs",
-              "RelativeToolTip": "..\\BankSystem.Infrastructure\\Data\\AppDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAuAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T00:43:48.412Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "Transaction.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Projetos\\Bank System\\Back-End\\Domain\\Entities\\Transaction.cs",
-              "RelativeDocumentMoniker": "..\\Domain\\Entities\\Transaction.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Projetos\\Bank System\\Back-End\\Domain\\Entities\\Transaction.cs",
-              "RelativeToolTip": "..\\Domain\\Entities\\Transaction.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAyAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T00:34:00.921Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
               "Title": "Student.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Projetos\\Bank System\\Back-End\\Domain\\Entities\\Student.cs",
               "RelativeDocumentMoniker": "..\\Domain\\Entities\\Student.cs",
               "ToolTip": "C:\\Users\\user\\Desktop\\Projetos\\Bank System\\Back-End\\Domain\\Entities\\Student.cs",
               "RelativeToolTip": "..\\Domain\\Entities\\Student.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAYwBYAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T00:33:57.375Z",
+              "WhenOpened": "2026-06-02T02:22:02.134Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 4,
               "Title": "Saving.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Projetos\\Bank System\\Back-End\\Domain\\Entities\\Saving.cs",
               "RelativeDocumentMoniker": "..\\Domain\\Entities\\Saving.cs",
               "ToolTip": "C:\\Users\\user\\Desktop\\Projetos\\Bank System\\Back-End\\Domain\\Entities\\Saving.cs",
               "RelativeToolTip": "..\\Domain\\Entities\\Saving.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAYwBUAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T00:33:56.781Z",
+              "WhenOpened": "2026-06-02T02:22:01.642Z",
               "EditorCaption": ""
             },
             {
@@ -140,9 +79,9 @@
               "RelativeDocumentMoniker": "..\\Domain\\Entities\\Joint.cs",
               "ToolTip": "C:\\Users\\user\\Desktop\\Projetos\\Bank System\\Back-End\\Domain\\Entities\\Joint.cs",
               "RelativeToolTip": "..\\Domain\\Entities\\Joint.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T00:33:56.245Z",
+              "WhenOpened": "2026-06-02T02:22:01.023Z",
               "EditorCaption": ""
             },
             {
@@ -153,35 +92,48 @@
               "RelativeDocumentMoniker": "..\\Domain\\Entities\\Cheking.cs",
               "ToolTip": "C:\\Users\\user\\Desktop\\Projetos\\Bank System\\Back-End\\Domain\\Entities\\Cheking.cs",
               "RelativeToolTip": "..\\Domain\\Entities\\Cheking.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T00:33:55.556Z",
+              "WhenOpened": "2026-06-02T01:43:57.61Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "TypeSituation.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Projetos\\Bank System\\Back-End\\Domain\\Enums\\TypeSituation.cs",
-              "RelativeDocumentMoniker": "..\\Domain\\Enums\\TypeSituation.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Projetos\\Bank System\\Back-End\\Domain\\Enums\\TypeSituation.cs",
-              "RelativeToolTip": "..\\Domain\\Enums\\TypeSituation.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "Card.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Projetos\\Bank System\\Back-End\\Domain\\Entities\\Card.cs",
+              "RelativeDocumentMoniker": "..\\Domain\\Entities\\Card.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Projetos\\Bank System\\Back-End\\Domain\\Entities\\Card.cs",
+              "RelativeToolTip": "..\\Domain\\Entities\\Card.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T00:19:44.856Z",
+              "WhenOpened": "2026-06-02T01:39:14.168Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Account.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Projetos\\Bank System\\Back-End\\Domain\\Entities\\Account.cs",
-              "RelativeDocumentMoniker": "..\\Domain\\Entities\\Account.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Projetos\\Bank System\\Back-End\\Domain\\Entities\\Account.cs",
-              "RelativeToolTip": "..\\Domain\\Entities\\Account.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB0AAAAeAAAAAAAAAA==",
+              "DocumentIndex": 6,
+              "Title": "Enums.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Projetos\\Bank System\\Back-End\\Domain\\Enums\\Enums.cs",
+              "RelativeDocumentMoniker": "..\\Domain\\Enums\\Enums.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Projetos\\Bank System\\Back-End\\Domain\\Enums\\Enums.cs",
+              "RelativeToolTip": "..\\Domain\\Enums\\Enums.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T00:19:15.877Z",
+              "WhenOpened": "2026-06-01T01:57:01.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Projetos\\Bank System\\Back-End\\BankSystem.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "..\\BankSystem.Infrastructure\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Projetos\\Bank System\\Back-End\\BankSystem.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "..\\BankSystem.Infrastructure\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAABUAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T00:43:48.412Z",
               "EditorCaption": ""
             }
           ]
